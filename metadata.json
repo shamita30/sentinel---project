@@ -1,0 +1,9 @@
+{
+  "name": "Sentinel",
+  "description": "Student Management System",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
